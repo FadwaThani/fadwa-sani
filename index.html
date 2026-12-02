@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fadwa Sani – Game Developer</title>
+<meta name="description" content="Portfolio of Fadwa Sani, game developer: Fehid’s Adventure, Stellar She-Ro (AR) and Time Guard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1a3b;--paper:#f1ecfb;--violet:#6c4bff;--soft:#5d5880}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem clamp(1rem,5vw,3rem);font-weight:600}
+nav div{display:flex;gap:1.5rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{text-align:center;padding:2rem 1rem 3rem}
+.sprite{width:clamp(140px,22vw,200px);height:auto;display:block;margin:0 auto}
+.ground{height:10px;max-width:420px;margin:0 auto 1.75rem;background:repeating-linear-gradient(90deg,var(--ink) 0 20px,var(--violet) 20px 40px)}
+h1{font-size:clamp(2.75rem,9vw,5.5rem);font-weight:800;letter-spacing:-.02em}
+.role{font-size:1.25rem;color:var(--soft);margin:.5rem 0 2.25rem}
+.index{max-width:520px;margin:0 auto;text-align:left;list-style:none;padding:0}
+.index a{display:flex;justify-content:space-between;gap:1rem;padding:.9rem .25rem;border-top:2px solid var(--ink);text-decoration:none;font:800 1.35rem 'Bricolage Grotesque',sans-serif;transition:background .15s,color .15s}
+.index li:last-child a{border-bottom:2px solid var(--ink)}
+.index span{font:400 .95rem Figtree,sans-serif;align-self:center;opacity:.75}
+.index a:hover{background:var(--ink);color:var(--paper)}
+main{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,5vw,3rem)}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin:3rem 0 1.5rem}
+.game{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0;border-top:2px solid var(--ink)}
+.game:nth-of-type(even) .shot{order:2}
+.shot{position:relative;aspect-ratio:4/3;border:3px solid var(--ink);background:var(--c);display:grid;place-items:center;overflow:hidden}
+.shot b{font:800 clamp(1.5rem,4vw,2.5rem)/1.1 'Bricolage Grotesque',sans-serif;padding:1rem;text-align:center}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.game h3{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:800}
+.tag{color:var(--soft);font-weight:600;margin:.25rem 0 1rem}
+.game p+p{margin-top:.75rem}
+details{margin-top:1.25rem;border-left:5px solid var(--c);padding-left:1rem}
+summary{cursor:pointer;font-weight:600}
+details ol,details ul{margin:.6rem 0 0 1.25rem}
+.btn{display:inline-block;margin-top:1.25rem;padding:.65rem 1.25rem;border:3px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:600;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:var(--paper);color:var(--ink)}
+.gallery{grid-column:1/-1;order:3;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--ink)}
+.about{border-top:2px solid var(--ink);padding-bottom:3rem;max-width:640px}
+.about p+p{margin-top:.75rem}
+footer{text-align:center;padding:2rem 1rem;color:var(--soft);font-size:.95rem}
+@keyframes step{50%{transform:translateY(-1px)}}
+@keyframes bob{50%{transform:translateY(-.5px)}}
+.b{animation:bob .6s steps(1) infinite}
+.l{animation:step .6s steps(1) infinite}
+.r{animation:step .6s steps(1) infinite -.3s}
+@media(prefers-reduced-motion:reduce){.b,.l,.r{animation:none}}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}.game{grid-template-columns:1fr;gap:1.5rem}.game:nth-of-type(even) .shot{order:0}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#top">Fadwa Sani</a>
+  <div><a href="#games">Games</a><a href="#about">About</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="sprite" id="sprite" viewBox="0 0 16 19" shape-rendering="crispEdges" role="img" aria-label="Pixel-art girl game developer wearing headphones"></svg>
+  <div class="ground"></div>
+  <h1>Fadwa Sani</h1>
+  <p class="role">Game Developer</p>
+  <ul class="index">
+    <li><a href="#fehid">Fehid’s Adventure <span>2D platformer</span></a></li>
+    <li><a href="#stellar">Stellar She-Ro <span>AR game</span></a></li>
+    <li><a href="#timeguard">Time Guard <span>Endless runner</span></a></li>
+    <li><a href="#depths">Depths Of Harmony <span>Submarine game</span></a></li>
+  </ul>
+</header>
+
+<main>
+  <h2 id="games">Games</h2>
+  <div id="list"></div>
+
+  <section class="about" id="about">
+    <h2>About</h2>
+    <p>Hi, I’m Fadwa, a game developer. I like building worlds people can step into: AR adventures, 2D platformers and endless runners with a story behind them.</p>
+    <p>Each game starts from a real idea: a trip to space, a dive into the sea, a village stuck in time.</p>
+  </section>
+</main>
+
+<footer>© 2026 Fadwa Sani</footer>
+
+<script>
+/* Pixel-art girl in the hero. Replace this with your own picture if you like. */
+const pal={h:'#2b1b3d',s:'#f3c9a5',e:'#1d1a3b',c:'#f59ba1',a:'#6c4bff',v:'#2ec4b6',y:'#ff6b6b',q:'#ffc857'};
+const rows=[
+".....aaaaaa.....",
+"....hhhhhhhh....",
+"...hhhhhhhhhh...",
+"...hhsssssshh...",
+"...ahsessesha...",
+"...ahcsssscha...",
+"....hssssssh....",
+"....h.ssss.h....",
+"....h..ss..h....",
+"....vvvvvvvv....",
+"...svvvvvvvvs...",
+"...svvvvvvvvs...",
+"...svvyvvvvvs...",
+"....vvvvvvvv....",
+"...qqqqqqqqqq...",
+"....qqqqqqqq....",
+".....ss..ss.....",
+".....ss..ss.....",
+"....yyy..yyy...."];
+let up='',l='',r='';
+rows.forEach((row,y)=>[...row].forEach((ch,x)=>{
+  if(ch==='.')return;
+  const rc=`<rect x="${x}" y="${y}" width="1" height="1" fill="${pal[ch]}"/>`;
+  if(y<16)up+=rc;else if(x<8)l+=rc;else r+=rc;
+}));
+document.getElementById('sprite').innerHTML=`<g class="b">${up}</g><g class="l">${l}</g><g class="r">${r}</g>`;
+
+/* Games. Put your pictures in the assets folder using these file names. */
+const games=[
+{id:'fehid',t:'Fehid’s Adventure',tag:'2D platformer made in Unity',c:'#ffc857',img:'assets/fehid.png',
+ p:['A 2D platformer adventure.']},
+{id:'stellar',t:'Stellar She-Ro (AR)',tag:'Augmented reality game',c:'#b8a7ff',img:'assets/stellar-she-ro.png',
+ p:['An immersive augmented reality game where you explore space as a brave astronaut. You meet a mysterious alien skeleton, and the adventure turns into an epic battle for survival.',
+    'The idea comes from Rayana Bernawi’s last trip to space. The name is a play on words: “Stellar” for the vastness of space, and “She-Ro” for a strong, heroic female character you get to play.'],
+ m:['How to play with image targets',['Install the AR game app on your phone.','Open it and allow camera access.','Find an image target in the game.','Point your camera at it so the whole target is in view.','The app recognizes the target and places characters and gameplay on your real-world view.'],'ol']},
+{id:'timeguard',t:'Time Guard',tag:'2D endless runner for PC and WebGL, also called Start from Zero',c:'#ff9b8f',img:'assets/time-guard-title.webp',link:'https://fadwath.itch.io/time-guard',
+ gal:[['assets/time-guard-run.webp','Mira jumping over an enemy in the forest level'],['assets/time-guard-puzzle.webp','Sliding clock puzzle'],['assets/time-guard-story.webp','Mira in a story scene'],['assets/time-guard-win.webp','You win screen with Mira holding Time Batteries']],
+ p:['Mira Village froze in time when its magical clock broke apart. Run through fragmented timelines as Mira, collect Time Batteries and restart the clock before time stops forever.',
+    'It’s a story about second chances and rebuilding from nothing. Every run brings new speed, patterns and challenges, with a new stage every 10 batteries.'],
+ m:['Controls and goal',['Left and Right arrow keys: move Mira.','Space: jump over obstacles. Hold it to jump higher.','Collect Time Batteries to raise your score.','Avoid enemies and gaps.','Reach the Fix Point to watch Mira repair the clock.'],'ul']},
+{id:'depths',t:'Depths Of Harmony',tag:'Deep-sea submarine game',c:'#7fe0d6',img:'assets/depths-of-harmony.png',
+ p:['Dive deep and pilot the submarine with care. Reach the shipwreck before your oxygen runs out, and watch out for the roaming whales: four collisions halt your submarine.','Are you up for the challenge? Make it all flow!']}
+];
+document.getElementById('list').innerHTML=games.map(g=>`
+<article class="game" id="${g.id}" style="--c:${g.c}">
+  <div class="shot"><b>${g.t}</b><img src="${g.img}" alt="${g.t} screenshot" loading="lazy" onerror="this.remove()"></div>
+  <div>
+    <h3>${g.t}</h3>
+    <p class="tag">${g.tag}</p>
+    ${g.p.map(x=>`<p>${x}</p>`).join('')}
+    ${g.m?`<details><summary>${g.m[0]}</summary><${g.m[2]}>${g.m[1].map(i=>`<li>${i}</li>`).join('')}</${g.m[2]}></details>`:''}
+    ${g.link?`<a class="btn" href="${g.link}" target="_blank" rel="noopener">Play or download on itch.io</a>`:''}
+  </div>
+  ${g.gal?`<div class="gallery">${g.gal.map(([s,a])=>`<a href="${s}" target="_blank" rel="noopener"><img src="${s}" alt="${a}" loading="lazy"></a>`).join('')}</div>`:''}
+</article>`).join('');
+</script>
+</body>
+</html>
