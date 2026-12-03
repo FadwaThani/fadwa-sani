@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -65,7 +64,7 @@ footer{text-align:center;padding:2rem 1rem;color:var(--soft);font-size:.95rem}
   <a href="#top">Fadwa Sani</a>
   <div><a href="#games">Games</a><a href="#about">About</a></div>
 </nav>
- 
+
 <header class="hero" id="top">
   <svg class="sprite" id="sprite" viewBox="0 0 16 19" shape-rendering="crispEdges" role="img" aria-label="Pixel-art girl game developer wearing headphones"></svg>
   <div class="ground"></div>
@@ -78,20 +77,20 @@ footer{text-align:center;padding:2rem 1rem;color:var(--soft);font-size:.95rem}
     <li><a href="#depths">Depths Of Harmony <span>Submarine game</span></a></li>
   </ul>
 </header>
- 
+
 <main>
   <h2 id="games">Games</h2>
   <div id="list"></div>
- 
+
   <section class="about" id="about">
     <h2>About</h2>
     <p>Hi, I’m Fadwa, a game developer. I like building worlds people can step into: AR adventures, 2D platformers and endless runners with a story behind them.</p>
     <p>Each game starts from a real idea: a trip to space, a dive into the sea, a village stuck in time.</p>
   </section>
 </main>
- 
+
 <footer>© 2026 Fadwa Sani</footer>
- 
+
 <script>
 /* Pixel-art girl in the hero. Replace this with your own picture if you like. */
 const pal={h:'#2b1b3d',s:'#f3c9a5',e:'#1d1a3b',c:'#f59ba1',a:'#6c4bff',v:'#2ec4b6',y:'#ff6b6b',q:'#ffc857'};
@@ -122,24 +121,24 @@ rows.forEach((row,y)=>[...row].forEach((ch,x)=>{
   if(y<16)up+=rc;else if(x<8)l+=rc;else r+=rc;
 }));
 document.getElementById('sprite').innerHTML=`<g class="b">${up}</g><g class="l">${l}</g><g class="r">${r}</g>`;
- 
+
 /* Games. Put your pictures in the assets folder using these file names. */
 const games=[
-{id:'fehid',t:'Fehid’s Adventure',tag:'Platform game on the App Store',c:'#ffc857',img:'assets/fehid.webp',
+{id:'fehid',t:'Fehid’s Adventure',tag:'Platform game on the App Store',c:'#ffc857',img:'fehid.webp',
  p:['A platform game that brings the vibrant culture of Saudi Arabia to life, with classic platforming gameplay and a captivating narrative.',
     'Play through three distinct stages, each showing a different era of Saudi history, and discover the country’s historical roots and cultural heritage along the way.'],
  m:['Development highlights',['Built with SpriteKit, Apple’s 2D game engine, for smooth and immersive gameplay.','Available for download on the App Store.'],'ul']},
-{id:'stellar',t:'Stellar She-Ro (AR)',tag:'Augmented reality game',c:'#b8a7ff',img:'assets/stellar-she-ro.webp',
+{id:'stellar',t:'Stellar She-Ro (AR)',tag:'Augmented reality game',c:'#b8a7ff',img:'stellar-she-ro.webp',
  p:['An immersive augmented reality game where you explore space as a brave astronaut. You meet a mysterious alien skeleton, and the adventure turns into an epic battle for survival.',
     'The idea comes from Rayana Bernawi’s last trip to space. The name is a play on words: “Stellar” for the vastness of space, and “She-Ro” for a strong, heroic female character you get to play.'],
  m:['How to play with image targets',['Install the AR game app on your phone.','Open it and allow camera access.','Find an image target in the game.','Point your camera at it so the whole target is in view.','The app recognizes the target and places characters and gameplay on your real-world view.'],'ol']},
-{id:'timeguard',t:'Time Guard',tag:'2D endless runner for PC and WebGL, also called Start from Zero',c:'#ff9b8f',img:'assets/time-guard-title.webp',link:'https://fadwath.itch.io/time-guard',
- gal:[['assets/time-guard-run.webp','Mira jumping over an enemy in the forest level'],['assets/time-guard-puzzle.webp','Sliding clock puzzle'],['assets/time-guard-story.webp','Mira in a story scene'],['assets/time-guard-win.webp','You win screen with Mira holding Time Batteries']],
+{id:'timeguard',t:'Time Guard',tag:'2D endless runner for PC and WebGL, also called Start from Zero',c:'#ff9b8f',img:'time-guard-title.webp',link:'https://fadwath.itch.io/time-guard',
+ gal:[['time-guard-run.webp','Mira jumping over an enemy in the forest level'],['time-guard-puzzle.webp','Sliding clock puzzle'],['time-guard-story.webp','Mira in a story scene'],['time-guard-win.webp','You win screen with Mira holding Time Batteries']],
  p:['Mira Village froze in time when its magical clock broke apart. Run through fragmented timelines as Mira, collect Time Batteries and restart the clock before time stops forever.',
     'It’s a story about second chances and rebuilding from nothing. Every run brings new speed, patterns and challenges, with a new stage every 10 batteries.'],
  m:['Controls and goal',['Left and Right arrow keys: move Mira.','Space: jump over obstacles. Hold it to jump higher.','Collect Time Batteries to raise your score.','Avoid enemies and gaps.','Reach the Fix Point to watch Mira repair the clock.'],'ul']},
-{id:'depths',t:'Depths Of Harmony',tag:'Deep-sea submarine game',c:'#7fe0d6',img:'assets/depths-title.webp',
- gal:[['assets/depths-gameplay.webp','Gameplay with fish, time and oxygen counters']],
+{id:'depths',t:'Depths Of Harmony',tag:'Deep-sea submarine game',c:'#7fe0d6',img:'depths-title.webp',
+ gal:[['depths-gameplay.webp','Gameplay with fish, time and oxygen counters']],
  m:['Controls',['Up and Down arrow keys: steer the submarine.'],'ul'],
  p:['Dive deep and pilot the submarine with care. Reach the shipwreck before your oxygen runs out, and watch out for the roaming whales: four collisions halt your submarine.','Are you up for the challenge? Make it all flow!']}
 ];
@@ -158,3 +157,4 @@ document.getElementById('list').innerHTML=games.map(g=>`
 </script>
 </body>
 </html>
+
